@@ -51,6 +51,38 @@ processes and policies.
 will work on supporting our volunteers and focusing efforts on marketing,
 social media and fundraising.
 
+  * **Volunteer Orientation and Support**: This team will be responsible for
+    helping all new volunteers apply and direct them to teams that best suit
+    their skill sets. They will also be responsible for volunteer data collection
+    and organization. They will also be responsible for establishing a
+    recognition program for our contributors. This team will be required to
+    collaborate with the Operations team and provide volunteer data for task
+    assignment.
+
+  * **Marketing**: This team is responsible for branding, social media and
+    management, and event planning. They will create the face of the
+    organization and ensure that our materials and branding align with our
+    mission statement in collaboration with the design team.
+    
+  * **Design**: The design team will be responsible for designing promotional
+    material, digital material, and website design.
+    
+  * **Market Research**: This team will assess the market and handle all
+    analytics for the programs and efforts of the public relations and
+    marketing teams. They will oversee and ensure that programs are effective
+    in spreading our message. They will also consult with all other Recognition
+    team subgroups on all promotions.
+    
+  * **Public Relations**: This team is responsible for executing our public
+    outreach programs for fundraising, creating press releases, and building
+    positive relationships with the media and the public. This team will work
+    closely in collaboration with the Marketing team to create promotional
+    materials and align with our marketing programs. They will also be
+    responsible for collecting funds from fundraising accounting and
+    information to be shared with the operations team. Skills needed in this
+    team are public relations, journalism, public speaking, project management,
+    and bookkeeping.
+
 In regards to overall organization hierarchy, leadership is taking the
 direction of leaning on Eddie Brown's availability and talents for executing
 the will of our mission, with the support of the various leaders to make the
