@@ -42,6 +42,38 @@ support and help coordinate the efforts of the other teams. Talents include
 project management, accounting, logistics, business intelligence and
 human resources.
 
+  * **Accounting**: Responsible for bookkeeping, financial reporting and
+    analysis. Will work in concert with the Recognition and Oversight teams
+    around fundraising and non-profit work.
+
+  * **Volunteers Staffing**: Responsible for identifying high priority areas
+    within the organization and managing scale of other teams. Will work in
+    concert with the Recognition team in order to identify where the highest
+    needs are and how to best support that.
+
+  * **Project Management**:
+
+    * **Tooling Overview**: Responsible for identifying
+      valuable tooling and creating guidelines and tutorials for usage.
+      Will also handle tool specific oversight, such as Slack moderation.
+
+    * **Dev Team**: Internal dev team to work with meta projects. Primary work
+      will be supporting Volunteers Staffing but could evolve as internal
+      needs arise.
+
+  * **Business Intelligence**:
+
+    * **Internal Iterative Team**: Analyze existing processes to determine
+      areas of improvement. Works in concert with the Oversight team and
+      will provide internal reporting.
+
+    * **Research and Development**: Responsible for procuring information and
+      presenting it in a way that's easily digestible, both for decision makers
+      and the public at large. Research that's not directly siloed in the other
+      teams will be the responsibility of this team. This team's primary
+      concern is to support the Engineering team by procuring and consolidating
+      data sources and resources.
+
 * The **Oversight** team will work to keep the mission lean and directed, making
 sure everything's above board. It will involve those of us that can contribute
 towards security, legal compliance, and striving to continuously improve
