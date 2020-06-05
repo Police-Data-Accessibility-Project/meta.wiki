@@ -44,7 +44,7 @@ to scale responsibly and sustainably. Our next major milestone is to
 establish a nonprofit entity. Our initial research into 501c organizations
 indicates it is no small task, and we need help to do it well.
 
-## Contributing to the Wikiu
+## Contributing to the Wiki
 
 If you're interested in contributing to the wiki, you can follow
 these steps:
