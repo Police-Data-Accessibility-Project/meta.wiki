@@ -9,33 +9,18 @@ central metric by which we measure the organization's success. This will
 include talents from software development, data analysis, and everything
 related to delivering the PDAP system.
 
-  * **Scraping Engineers**: The Scraping subteam is responsible for
-    maintaining code pertentnt to the retrieval of public records. This
-    may include, but is not limited to, scraping and crawling public
-    websites, PDFs, or other document types.
+  * **Collection (Data Engineers)**: The Collection team is responsible for
+    defining data architecture and scope, as well as creating and maintaining
+    codebases pertinent to the retrieval of public records.
 
-  * **Backend Engineers**: The Backend subteam is responsible for creating
-    and maintaining codebases responsible for distribution of data being
-    retrieved by the Scraping sub-team, as well as integration with third
-    party workflows and possibly other generic programmatic projects.
+  * **Infrastructure (DevOps Engineers)**: The Infrastructure team is
+    responsible for creating, maintaining, and checking the health and
+    security of digital infrastructure. This includes all aspects of
+    deployment.
 
-  * **UI/UX Engineers**: The UI/UX subteam is responsible for creating and
-    maintaining designs and workflows for user interactivity with data
-    available from backend systems, as well as conducting interviews and
-    testing user interactions with end users.
-
-  * **Frontend Engineers**: The Frontend subteam is responsible for creating
-    and maintaining codebases responsible for consumption and display of
-    information from backend systems and for bringing designs and workflows
-    from the UI/UX subteam to life.
-
-  * **DevOps Engineers**: The DevOps subteam is responsible for creating,
-    maintaining, and checking the health of digital infrastructure. This
-    includes all aspects of deployment for all systems (databases, programs
-    written in various languages, static websites, server management, etc.)
-
-  * **Technical Leaders**: Technical Leaders are responsible for helping all
-    subteams accomplish their goals.
+  * **Distribution (Backend Engineers)**: The Distrubution team is responsible
+    for distribution of data, as well as integrations with third-party
+    workflows.
 
 * The **Operations** team is identified as our central nervous system that will
 support and help coordinate the efforts of the other teams. Talents include
