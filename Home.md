@@ -44,9 +44,25 @@ to scale responsibly and sustainably. Our next major milestone is to
 establish a nonprofit entity. Our initial research into 501c organizations
 indicates it is no small task, and we need help to do it well.
 
-## Contributing to the Wiki
+## Contributing to the Wikiu
 
-If you're interested in contributing to the wiki, check out
-[this resource] about how to make a wiki Pull Request.
+If you're interested in contributing to the wiki, you can follow
+these steps:
+
+1) Fork the [PDAP project repo](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project)
+
+2) Clone your fork's copy of the wiki, which should be located at
+`https://github.com/<your-username>/Police-Data-Accountability-Project.wiki.git`
+
+3) Make any edits you'd like to make
+
+4) Push your edits to your own fork. At this point you should be able
+to see your changes rendered in the Wiki tab of your fork.
+
+5) Open a GitHub Issue on the main repository with a link to your updated
+wiki entry. Once your change is accepted, one of our maintainers will merge
+the changes for you.
+
+You can learn more about the GitHub Wiki merge process from [this resource].
 
 [this resource]: https://gist.github.com/larrybotha/10650410
