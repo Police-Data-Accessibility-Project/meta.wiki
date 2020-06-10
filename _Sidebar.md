@@ -1,6 +1,18 @@
 [Home Page](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki)
 
-[Frequently Asked Questions](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/FAQ)
+<details>
+	<summary> Frequently Asked Questions </summary>
+
++ [General](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/General-FAQ)
++ [New Volunteers](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/New-Volunteers-FAQ)
++ [Engineering](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Engineering-FAQ)
++ [Operations](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Operations-FAQ)
++ [Oversight](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Oversight-FAQ)
++ [Recognition](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Recognition-FAQ)
+
+</details>
+
+
 
 [Effort Groups](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Effort-Groups)
 
