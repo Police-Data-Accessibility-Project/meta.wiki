@@ -1,5 +1,7 @@
 [Home Page](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki)
 
+[Frequently Asked Questions](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/FAQ)
+
 [Effort Groups](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Effort-Groups)
 
 [Organization](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Organization)
