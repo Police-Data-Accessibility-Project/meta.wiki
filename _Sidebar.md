@@ -19,8 +19,6 @@
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
 
-<summary>&ensp;&ensp; 2020 05 31 Status Meeting Minutes</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
-
 + [Meeting Minutes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
 
 </details>
