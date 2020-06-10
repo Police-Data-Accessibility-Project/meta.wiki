@@ -1,4 +1,5 @@
-# Highlights
+# 5/30 Highlights
+
 The organization will maintain a product focus in order to simplify ad hoc contribution from the public. Efforts are distilled into 4 overarching teams: product, operations, security & oversight, and recognition.
 
 Product team focuses on the core of the mission and will be the central metric by which we measure the organization's success. This will include talents from software development, data analysis, and everything related to delivering the product. The operations team is identified as our central nervous system that will support and help coordinate the efforts of the other teams. Talents include folks from project management, accounting, logistics, business intelligence and human resources. Oversight team will work to keep the mission lean and directed, making sure everything's above board. It will involve those of us that can contribute towards security, legal compliance, and striving to continuously improve processes and policies. Recognition team will primarily be the face of our mission. Contributors will work on supporting our volunteers and focusing efforts on marketing, social media and fundraising.
