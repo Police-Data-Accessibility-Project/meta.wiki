@@ -15,6 +15,17 @@
 </details>
 
 <details>
+<summary>&ensp;&ensp; 2020 05 31 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+
++ [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
+
+<summary>&ensp;&ensp; 2020 05 31 Status Meeting Minutes</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+
++ [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
+
+</details>
+
+<details>
 <summary>&ensp;&ensp; 2020 06 06 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-06_StatusMeeting)
