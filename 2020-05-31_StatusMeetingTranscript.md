@@ -1,5 +1,7 @@
-5_31_2020_data_team_pdap_kickoff
-[00:00:00] Goose: [00:00:00] And , so Sid has been helping me put together an agenda for this, but, basically what you'll see here is we have two high level items we'd like to do intros and discuss member's skill sets because, though, this is an open source project and we are probably going to see a lot of people come and go.
+5_31_2020_data_team_pdap_kickoff. 
+
+[00:00:00] Goose: [00:00:00] And , so Sid has been helping me put together an agenda for this, but, basically what you'll see here is we have two high level items we'd like to do intros and discuss member's skill sets because, though, this is an open source project and we are probably going to see a lot of people come and go.  
+
 [00:00:21] The fact that right now, in the early stages, we have folks who are making introductions and, getting to know each other go a long way towards capturing some of that momentum. So, I'll be taking notes during this meeting. So, I'll mute myself. I do that cause my keyboard is loud, but what we'll do is just, go down the list that I have here in front of me, based on Discord and we'll do introductions.
 [00:00:43] I'll start with myself. I have roughly 10 years in the IT industry. Mostly in systems administration, design architecting, with the last couple of years being focused in cloud development and, data and AI architecture. And, the skill sets I [00:01:00] think I bring to the table are going to be some development skillsets.
 [00:01:03] C# no JS. So, a little bit of Python as well as a cloud design architecture when it relates to, systems and data. So why don't we go down the list and go with Austin next? 
