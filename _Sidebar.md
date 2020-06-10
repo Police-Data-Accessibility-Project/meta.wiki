@@ -19,7 +19,7 @@
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
 
-+ [Meeting Minutes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
++ [Meeting Transcript](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
 
 </details>
 
