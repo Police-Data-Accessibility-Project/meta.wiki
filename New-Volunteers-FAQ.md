@@ -12,3 +12,5 @@ You can also join the project's subreddit:
 Or the project GitHub:
 
 [https://github.com/Police-Data-Accessibility-Project](https://github.com/Police-Data-Accessibility-Project)
+
+_This page is a work in progress, stay tuned for more content._
