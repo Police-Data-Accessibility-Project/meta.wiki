@@ -19,8 +19,8 @@
 _RedditName(slackName) - TZ - availability_
 
 * rubbermilitia(rubbermilitia) - EST - 11am-12pm, 6pm-10pm
-* TheTwelfthAcidRapper(m)
-* Joka86(Ryan Sammy)
+* TheTwelfthAcidRapper(m) - CST - Most of the time
+* Joka86(Ryan Sammy) - EST - 7am-10pm
 
 ## Meeting Minutes
 [06-10-2020](Reddit-Moderation-and-Governance-meeting-06-10-2020)
