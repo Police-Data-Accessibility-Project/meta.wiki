@@ -13,6 +13,7 @@
 ### Links
 * [GH Wiki Page](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Reddit-Moderation-and-Governance)
 * [GH Kanban Page](https://github.com/orgs/Police-Data-Accessibility-Project/projects/8)
+* [Discord invite link](https://discord.gg/Xx6e2r5)
 
 ## Moderator Timezones and availability 
 _RedditName(slackName) - TZ - availability_
