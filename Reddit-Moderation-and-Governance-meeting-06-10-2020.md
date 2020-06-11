@@ -1,6 +1,9 @@
 ## Schedule
 
+* Review wiki page
+  * https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Reddit-Moderation-and-Governance
 * Review github kanban board
+  * https://github.com/orgs/Police-Data-Accessibility-Project/projects/8
   * Get mods signed up for github if needed
   * Review tasks
   * Assign tasks to mods
