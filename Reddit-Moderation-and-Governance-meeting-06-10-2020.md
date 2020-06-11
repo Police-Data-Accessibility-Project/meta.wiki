@@ -21,3 +21,4 @@
   * RES
 
 ## Assigned tasks
+Ryan (-sidebar updates, update wiki, and post content from subreddit channel)
