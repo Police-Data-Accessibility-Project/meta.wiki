@@ -14,6 +14,11 @@
 ## Key Discussion Items
 ### Recognition
 
+### Engineering
+Skylar suggests initially scraping California and Delaware
+- California has web scraping legislation that may be helpful
+- Delaware has special corporate legislation
+
 ### Operations - Project Management
 #### Meeting flow
 Meetings will use the Agile standup format. Each person will share:
@@ -34,6 +39,7 @@ Participants stressed the need for processes to do the following:
 - Identify skills, including program management
 - Allow interested individuals to apply to sub-teams
 - Orient new members to the project and sub-teams
+- Apply for prilvileges, outside of team/sub-team leadership (discussed below)
 
 #### Onboarding new leaders
 - The teams and sub-teams do not currently have Technical Leaders
@@ -48,6 +54,9 @@ Participants discussed how the following sub-teams will fit into the project str
 - Visual: operations vs. recognition
 - Data analysis: it might be more imporant for PDAP to support external partners in using our data
 
+#### Funding and incorporation
+Incorporation was tabled due to expense.
+
 ### Recognition (volunteer orientation and support, marketing, design, market research, public relations)
 Participants discussed the need for establishing human resources and processes for communicating with external partners
 - Human resources: Need a communications sub-team that will manage:
@@ -56,5 +65,4 @@ Participants discussed the need for establishing human resources and processes f
 - Customer Relationship Management (CRM) tool
 	- A CRM will be important for Outreach
 	- The communications processes will need to extend beyond the CRM due to the need for vetting partners
-
-***
+- Dedicated email channels for communicating with partners
