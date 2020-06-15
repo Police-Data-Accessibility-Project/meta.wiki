@@ -22,17 +22,17 @@
 <summary>Meeting Notes</summary>
 
 <details>
-<summary>&ensp;&ensp; Status Meetings</summary>
+<summary>&ensp; Status Meetings</summary>
 
 <details>
-<summary>&ensp;&ensp;&ensp;&ensp; 2020 05 30 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+<summary>&ensp;&ensp; 2020 05 30 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-30_StatusMeeting)
 
 </details>
 
 <details>
-<summary>&ensp;&ensp;&ensp;&ensp; 2020 05 31 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+<summary>&ensp;&ensp; 2020 05 31 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-05-31_StatusMeeting)
 
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary>&ensp;&ensp;&ensp;&ensp; 2020 06 03 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+<summary>&ensp;&ensp; 2020 06 03 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-03_StatusMeeting)
 
@@ -50,7 +50,7 @@
 </details>
 
 <details>
-<summary>&ensp;&ensp;&ensp;&ensp; 2020 06 06 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
+<summary>&ensp;&ensp; 2020 06 06 Status Meeting</summary> <!-- &ensp;&ensp; is the equivalent of two spaces -->
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-06_StatusMeeting)
 
@@ -60,10 +60,10 @@
 </details> <!-- end of status meetings block -->
 
 <details>
-<summary>&ensp;&ensp; Recognition Team Meetings</summary>
+<summary>&ensp; Recognition Team Meetings</summary>
 
 <details>
-<summary>&ensp;&ensp;&ensp;&ensp; 2020 6 11 Recognition Meeting</summary>
+<summary>&ensp;&ensp; 2020 6 11 Recognition Meeting</summary>
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-6-11_RecognitionMeeting)
 
