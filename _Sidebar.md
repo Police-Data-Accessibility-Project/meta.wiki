@@ -67,7 +67,7 @@
 
 + [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-11_RecognitionMeeting)
 
-+ [Meeting Transcript](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-11_Recognition-Meeting-Transcript)
++ [Meeting Transcript](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-11_RecognitionMeetingTranscript)
 
 </details>
 
