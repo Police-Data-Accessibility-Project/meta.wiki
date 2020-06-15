@@ -63,11 +63,11 @@
 <summary>&ensp; Recognition Team Meetings</summary>
 
 <details>
-<summary>&ensp;&ensp; 2020 6 11 Recognition Meeting</summary>
+<summary>&ensp;&ensp; 2020 06 11 Recognition Meeting</summary>
 
-+ [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-6-11_RecognitionMeeting)
++ [Meeting Notes](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-11_RecognitionMeeting)
 
-+ [Meeting Transcript](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-6-11_Recognition-Meeting-Transcript)
++ [Meeting Transcript](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/2020-06-11_Recognition-Meeting-Transcript)
 
 </details>
 
