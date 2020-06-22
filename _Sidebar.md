@@ -80,4 +80,6 @@
 
 + [Reddit Moderation and Governance](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Reddit-Moderation-and-Governance)
 
++ [How To Help With Transcriptions](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/How-To-Help-With-Transcriptions)
+
 </details>
