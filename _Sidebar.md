@@ -12,7 +12,7 @@
 
 </details>
 
-
+[Pull Request Guidelines](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Pull-Request-Guidelines)
 
 [Effort Groups](https://github.com/Police-Data-Accessibility-Project/Police-Data-Accessibility-Project/wiki/Effort-Groups)
 
