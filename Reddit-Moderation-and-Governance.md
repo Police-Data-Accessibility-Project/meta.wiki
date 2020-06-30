@@ -22,6 +22,12 @@ _RedditName(slackName) - TZ - availability_
 * rubbermilitia(rubbermilitia) - EST - 11am-12pm, 6pm-10pm
 * TheTwelfthAcidRapper(m) - CST - Most of the time
 * Joka86(Ryan Sammy) - EST - 7am-10pm
+* demona1597(demon15) - EST - 10:00- 23:59 
+* ithawashala(H. Charley Bodkin) - EST - 8pm to 9pm
+* DeveloperForHire(Jason C) - EST - 10am-8pm
+* happyxpenguin(Kyle K.) - EST - 9-9 
+* 1point21giggawats(zmacks) - EST - Mon-Fri 8am - 10 am; 12PM - 3pm 
+
 
 ## Meeting Minutes
 [06-10-2020](Reddit-Moderation-and-Governance-meeting-06-10-2020)
