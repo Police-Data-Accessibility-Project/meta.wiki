@@ -3,6 +3,7 @@
 ## Resources
 
 ### PDAP Resources
+* [PDAP Subreddit Moderating Guide](https://docs.google.com/document/d/1x7p5sc_qG4JmggY5GnHRXZ4nngi7kqzULGuZgPaeRvA/edit#)
 * [Moderator vetting document](https://docs.google.com/document/d/1zYfzQ-IZInYjBYUVl6lVasQ-418jB2hBHnHx90AFAy0/edit#heading=h.tp7kkkgox8e)
 * [How to Contribute Document](https://docs.google.com/document/d/1OlpydhwiqycOaV4FO5D1D1wfFJowSA9vIFtVN6RgQeg/edit)
 
